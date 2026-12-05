@@ -1,0 +1,20 @@
+{
+  "name": "pipfile",
+  "package": "pipfile",
+  "version": "1.0.0",
+  "title": "مكتبة pipfile — مكتبة pipfile للغة APL للغة APL",
+  "description": "مكتبة pipfile للغة APL. كلمات عربية للغة APL تلف حزمة pipfile.",
+  "entry": "pipfile_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pipfile"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pipfile"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pipfile"
+}
