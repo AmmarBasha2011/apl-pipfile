@@ -3,7 +3,7 @@
  "package": "pipfile",
  "version": "1.0.0",
  "title": "مكتبة pipfile للغة APL",
- "description": "مكتبة pipfile للغة APL. كلمات عربية للغة APL تلف حزمة pipfile.",
+ "description": "قراءة ملفات Pipfile وإدارتها بأسماء عربية: المتطلبات والتحقق.",
  "entry": "pipfile_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
