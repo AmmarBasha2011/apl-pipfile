@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة pipfile للغة APL
 
 مكتبة pipfile للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pipfile`.
